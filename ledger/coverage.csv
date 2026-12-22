@@ -1,0 +1,27 @@
+﻿tool,vendor,score,source,evidence,scope
+逻辑综合,华大九天,3,华大九天 2025 年报（cninfo）,E1,多节点；国内产线公开采用【年报口径】
+逻辑综合,Synopsys,5,Synopsys 2025 Annual Report,E2,全球头部产线
+RTL仿真,华大九天,3,华大九天 2025 年报（cninfo）,E1,数字前端全流程组件
+RTL仿真,Synopsys,5,Synopsys 2025 Annual Report,E2,全球头部产线
+形式验证,华大九天,2,华大九天 2026 行动方案（cnstock）,E1,公开点工具
+形式验证,Synopsys,5,Synopsys 2025 Annual Report,E2,全球头部产线
+布局布线,华大九天,2,华大九天 2025 年报（cninfo）,E1,数字后端；先进节点验证未声明
+布局布线,Synopsys,5,Synopsys 2025 Annual Report,E2,全球头部产线
+静态时序,华大九天,2,华大九天 2025 年报（cninfo）,E1,
+静态时序,Synopsys,5,Synopsys 2025 Annual Report,E2,全球头部产线
+物理验证DRC/LVS,华大九天,3,华大九天 2025 年报（cninfo）,E1,晶圆制造 EDA 全流程
+物理验证DRC/LVS,Synopsys,5,Synopsys 2025 Annual Report,E2,全球头部产线
+SPICE仿真,华大九天,4,华大九天 2025 年报 + 战略核心 EDA 合作伙伴公告,E2,模拟电路全流程；客户金牌供应商
+SPICE仿真,Synopsys,5,Synopsys 2025 Annual Report,E2,全球头部产线
+DFT可测性设计,华大九天,1,,E0,
+DFT可测性设计,Synopsys,5,Synopsys 2025 Annual Report,E2,全球头部产线
+OPC光刻仿真,华大九天,2,华大九天 2026 行动方案（cnstock）,E1,晶圆制造 EDA
+OPC光刻仿真,Synopsys,5,Synopsys 2025 Annual Report,E2,全球头部产线
+3DIC先进封装,华大九天,3,华大九天 2026 行动方案：3DIC 全流程国内唯一,E1,2.5D/3D 异构集成；台积电验证未声明
+3DIC先进封装,Synopsys,4,Synopsys 2025 Annual Report,E2,3DIC 流程公开
+存储器EDA,华大九天,4,华大九天 2025 年报：存储 EDA 国内第一,E2,国内产线；限定条件未声明
+存储器EDA,Synopsys,4,Synopsys 2025 Annual Report,E2,
+射频EDA,华大九天,4,华大九天 2025 年报：射频 EDA 国内第一,E2,国内产线；限定条件未声明
+射频EDA,Synopsys,4,Synopsys 2025 Annual Report,E2,
+多物理场CAE,中望软件,3,中望 2025 年报：ZWMeshWorks 多学科求解器平台,E1,结构/流体；精度独立对比未找到
+多物理场CAE,Ansys,5,Ansys 2025 Annual Report,E2,全球行业基准
