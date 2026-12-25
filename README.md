@@ -1,5 +1,9 @@
 # eda-coverage-audit — 国产 EDA 覆盖率分级审计（garden-feasibility 17 号执行线）
 
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-24 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/eda-coverage-audit/commits/main) · **research-os 方法与执行线**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 零第三方依赖（Python 3.8+）。评分口径 0–5 冻结，每分带来源 + 证据级；
 「全球领先/国内第一」类主张强制限定条件审计。
 
