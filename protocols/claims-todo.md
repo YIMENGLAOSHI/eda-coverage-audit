@@ -1,6 +1,8 @@
+YIMENGLAOSHI/eda-coverage-audit files= 6 candidates= 1
+
 # claims 待登记清单（自动扫描，非结论）
 
-本文件由 `frontier-watch/tools/claim_scan.py` 扫描本仓 Markdown 生成。
+本文件由 `frontier-watch/tools/claim_scan.py` 生成。
 **它不是结论，也不判定真伪**——只是把带数字的表述摆出来，让作者决定哪些要登记。
 
 ## 为什么要有这一步
@@ -46,7 +48,15 @@
 
 清单里出现不等于有问题；清单里不出现也不等于没问题。
 
+**位置带 ⚠ 前缀的**：该路径在仓库文件树里不存在。登记前必须换成仓库内真实路径，否则 `evidence` 会指向不存在的文件，门禁无法核对。
+
 ## 当前状态
 
 1 条候选，**均未登记**。在登记之前，本仓的量化结论对外不成立。
 
+## 本轮处置结论
+
+| 项 | 内容 |
+|---|---|
+| 已登记 claim | zw-cae-60pct-ansys（reconciled=false，不可引用）；eda-score-gap-2.91-vs-4.75 |
+| 不登记及理由 | 「模拟全球领先」「存储射频国内第一」缺限定条件属不可比判据，不入 claim |
