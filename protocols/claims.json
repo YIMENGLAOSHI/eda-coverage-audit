@@ -1,6 +1,32 @@
 {
   "repo": "eda-coverage-audit",
-  "protocols_version": "v0.2.0",
-  "note": "对外宣称的量化结论逐条登记；pass@k/pass^k/CI 见 EVAL-005，multiplicity/power/I2/leak 见 STAT-006。空数组表示本仓当前无量化对外结论。",
-  "claims": []
+  "protocols_version": "v0.4.2",
+  "note": "取自 docs/RESULTS.md（2026-12-22）。评分为公开年报自述口径分级，未经第三方验证；不得读成产品优劣定论。",
+  "claims": [
+    {
+      "id": "eda-score-gap-2.91-vs-4.75",
+      "kind": "quant_claim",
+      "evidence": "docs/RESULTS.md",
+      "source_date": "2026-12-22",
+      "value": 2.91,
+      "unit": "分（5 分制综合均分）",
+      "reconciled": true,
+      "derivation": "华大九天综合均分 2.91 vs Synopsys 4.75；Synopsys 全线 5 分为「全球头部产线采用」公开常识未逐条挂 SHA（核心结论 3）",
+      "can_be_quoted": true,
+      "quote_scope": "仅指功能覆盖率分级均分，非性能/质量；引用须标注自述口径与 Synopsys 分值未逐条挂证"
+    },
+    {
+      "id": "zw-cae-60pct-ansys",
+      "kind": "quant_claim",
+      "evidence": "docs/RESULTS.md",
+      "source_date": "2026-12-22",
+      "value": 60,
+      "unit": "%",
+      "reconciled": false,
+      "derivation": "中望 CAE「某央企替代 Ansys ≥60%」判为 E0，无统一独立审计（第 26 行）",
+      "can_be_quoted": false,
+      "note": "无独立审计支撑，不得作为替代率事实引用；可引用的是「该主张无法核实」这一审计结论"
+    }
+  ],
+  "unregistered_note": "「模拟全流程全球领先」等宣称缺工艺节点与客户范围限定，判为不可比，属判据结论不入 claim。"
 }
