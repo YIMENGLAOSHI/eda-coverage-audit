@@ -1,5 +1,3 @@
-YIMENGLAOSHI/eda-coverage-audit files= 6 candidates= 1
-
 # claims 待登记清单（自动扫描，非结论）
 
 本文件由 `frontier-watch/tools/claim_scan.py` 生成。
@@ -12,13 +10,18 @@ YIMENGLAOSHI/eda-coverage-audit files= 6 candidates= 1
 
 规则：**未登记进 `claims.json` 的量化表述，对外不构成结论。**
 
-## 扫描结果
+## 扫描范围
 
-本仓共扫描 6 个 Markdown 文件，命中 1 条量化表述候选。
+本次扫描 6 个 Markdown 文件、3 个表格/JSON 台账文件，共命中 2 条量化表述候选
+（Markdown 1 条，台账 1 条）。
 
-| 位置 | 建议 kind | 信号 | 摘录 |
-|---|---|---|---|
-| `docs/RESULTS.md:26` | stat_test | pct | 4. **中望 CAE「某央企替代 Ansys ≥60%」E0** → 排除出结论（统一独立审计不存在）。 |
+台账也算候选，是因为**宣称为不因换了文件格式就不算宣称**。把数字写进 `ledger/*.csv`
+或 `registry/*.json` 不会让它消失，只会让只扫 Markdown 的工具漏掉它。
+
+| 位置 | 来源 | 建议 kind | 信号 | 摘录 |
+|---|---|---|---|---|
+| `docs/RESULTS.md:26` | Markdown | stat_test | pct | 4. **中望 CAE「某央企替代 Ansys ≥60%」E0** → 排除出结论（统一独立审计不存在）。 |
+| `ledger/claims.csv:7` | 台账 | stat_test | pct | CAE 在某央企替代 Ansys 比例 >= 60% |
 
 
 ## 怎么处理每一条
@@ -34,6 +37,10 @@ YIMENGLAOSHI/eda-coverage-audit files= 6 candidates= 1
 字段要求见 [docs/90-unified-ci.md](https://github.com/YIMENGLAOSHI/frontier-watch/blob/main/docs/90-unified-ci.md)，
 阈值依据见 [docs/91-field-calibration.md](https://github.com/YIMENGLAOSHI/frontier-watch/blob/main/docs/91-field-calibration.md)。
 
+**来自台账的候选**多一道工序：台账是自有权威记录，`protocols/claims.json` 只是门禁桥接。
+桥接时不要复制台账全文，只登记那些**对外会被人引用**的行；台账其余行留在原地，
+但它们同样受这条约束：未桥接 = 对外不构成结论。
+
 ## 建议 kind 的局限
 
 自动给出的 `agent_eval` / `stat_test` 只是按上下文词猜的：
@@ -44,7 +51,9 @@ YIMENGLAOSHI/eda-coverage-audit files= 6 candidates= 1
 ## 扫描器的已知漏报与误报
 
 - **漏**：中文数字（"三倍""一半"）、区间表述（"60 到 80"）、表格跨行的数值
+- **漏**：纯数值列（如 `energy_density_wh_kg=400`）没有百分号或倍数时抓不到，需人工看台账
 - **误**：预注册判据表里的阈值、预算表里的金额、审计判据（如 `≥20%` 是判据不是结果）
+- **误**：`data/*.json` 类原始采集数据里的统计量，不是本仓宣称
 
 清单里出现不等于有问题；清单里不出现也不等于没问题。
 
@@ -52,11 +61,5 @@ YIMENGLAOSHI/eda-coverage-audit files= 6 candidates= 1
 
 ## 当前状态
 
-1 条候选，**均未登记**。在登记之前，本仓的量化结论对外不成立。
+2 条候选，**均未登记**。在登记之前，本仓的量化结论对外不成立。
 
-## 本轮处置结论
-
-| 项 | 内容 |
-|---|---|
-| 已登记 claim | zw-cae-60pct-ansys（reconciled=false，不可引用）；eda-score-gap-2.91-vs-4.75 |
-| 不登记及理由 | 「模拟全球领先」「存储射频国内第一」缺限定条件属不可比判据，不入 claim |
